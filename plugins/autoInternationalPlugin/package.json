@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@babel/core": "^7.24.5",
+    "@babel/core": "^7.29.6",
     "@babel/generator": "^7.24.5",
     "@babel/helper-plugin-utils": "^7.24.5",
     "@babel/parser": "^7.24.5",
